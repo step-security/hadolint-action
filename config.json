@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "hadolint/hadolint-action",
+    "synced_tag": "v3.5.0",
+    "synced_commit": "06be81baf89a55ffd0e24b8f04a4185738dd3387",
+    "archived": false
+  }
+}
