@@ -1,4 +1,4 @@
-FROM ghcr.io/hadolint/hadolint:v2.15.1-alpine@sha256:a1d49ae1a4e83c1dbad26b8c1ad7588c8bd1e04f4866b34ad3cac50335198552
+FROM ghcr.io/hadolint/hadolint:v2.19.0-alpine@sha256:6b34edd646702f76fa1d1ba443b158ddd34343d4c7dd155af854d07136cf0fef
 
 # hadolint ignore=DL3018
 RUN apk add --no-cache --upgrade bash ca-certificates coreutils curl jq \
